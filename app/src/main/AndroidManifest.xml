@@ -3,11 +3,12 @@
 
     <application
         android:allowBackup="false"
-        android:label="إرسال واتساب"
+        android:label="Ninja Contact"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
         <activity
             android:name=".MainActivity"
+            android:label="إرسال واتساب"
             android:exported="true">
 
             <intent-filter>
@@ -17,5 +18,6 @@
             </intent-filter>
 
         </activity>
+
     </application>
 </manifest>
